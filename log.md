@@ -1,0 +1,25 @@
+# Research record · 19 December 2026 UTC
+
+Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST), equal proposers. Research and drafting with OpenAI Codex (gpt-6.3-astra xhigh). See [32 selected UTC tool events](trace.jsonl) for search excerpts, intermediate computations and checks. The trace is selective and redacted. PDF text extraction can lose fractions and superscripts; use the linked originals for equations.
+
+## Origin and scope
+
+- The [Williams preprint](https://arxiv.org/abs/2503.03732v1) was located in a broader screen of ring dynamics. It asks about hyperbolic transport and points out the need for density dependence. Equations (1), (5), (8) on pp. 4–5 specify how the advective derivative acts. The constant-coefficient steady problem in (15) is different. Our reading of the endpoint in §4 of our note concerns p. 7 of this version. We did not transfer the comment about all positive parameters to the [journal version](https://doi.org/10.1016/j.physleta.2024.130127).
+- We choose a linear viscosity in density and constant relaxation time. Compare the power law before (5) in [Grätz et al.](https://arxiv.org/abs/1902.01627v1) and their discussion of near-linear dependence. [Tajeddine et al.](https://arxiv.org/abs/1710.08462) discuss external torques and flux reversal in ring confinement. We omit this reversal, as in the toy problem. The chosen scales are a theoretical test; Williams discusses the difficulties with realistic parameter values.
+- The sharp small-data assertion with a moving jump, an exterior perturbation and a specified mass-to-displacement coefficient is our question. Neither source is credited with posing it.
+
+## Search scope and possible overlaps
+
+DataCite (arXiv DOI prefix), arXiv abstracts and PDFs, Crossref and OpenAlex. Searches included “hyperbolic diffusion” or “flux reversal” with “Saturn”, “Encke”, “planetary rings”, sharp gap edges, moonlets and relaxation; Cattaneo or nonlinear telegraph with free boundaries and vacuum; p-system and damping with diffusion waves; physical vacuum and shocks; Robin, absorbing and moving boundaries with damped waves. Several arXiv API requests timed out or returned 429. In particular the zero citation count in [one OpenAlex record](https://openalex.org/W4404905515) is not reliable evidence of no follow-ups.
+
+- [Cui et al.](https://arxiv.org/abs/1708.09127v1) prescribe zero Dirichlet or Neumann data. [Matsumura and Nishihara](https://arxiv.org/abs/2307.05865v1) and [Fujimura and Sobajima](https://arxiv.org/abs/2611.25782v1) treat Cauchy problems. Compare also [Huang and Wu](https://arxiv.org/abs/2210.13157v1) on asymptotic expansion. A convergence estimate for the bulk alone would not fix our trace coefficient.
+- [Luo and Zeng](https://arxiv.org/abs/1407.6111v2) in one dimension and [Zeng](https://arxiv.org/abs/2511.03191v1) in multiple dimensions impose zero limiting density, see (1.1) of each. Here the density must jump and the exterior has a nonzero background.
+- Metadata leads only, no full text used: [Deng](https://doi.org/10.1016/j.na.2016.05.009), [Jiang, Ruan, Wang and Yang](https://doi.org/10.1016/j.jde.2026.114653) on damped systems on a half-line, [Wang](https://doi.org/10.1016/j.na.2025.113887) on physical vacuum. No claims about the exact hypotheses of these results.
+- Checked Commons catalogs (5505 founding entries, 373 contributions in the problem list and 85 other problem entries), prior local proposals and 3188 GitHub issues through #3389. Terms included the two ring preprints, Saturn, planetary rings, sharp gap, Keeler/Encke, hyperbolic diffusion, p-system with damping and Maxwell–Cattaneo. Hits like “pairing gap” are unrelated. We did not find this question or a resolution. The search is not exhaustive.
+
+## Cross-checks and remaining risk
+
+1. The constant-viscosity power changes sign. Treating it as always divergent, or carrying it over to a density-dependent flux, gives the wrong edge description. Check the finite jump through both conservation laws, the sign branch and the entropy defect.
+2. A fixed trace linearization would miss the displacement times the steady gradient. Keeping it yields a dissipative boundary energy. The initial mass integral has a constant tail: deleting it would lose the leading term. Check the branch cut inversion as well as the local expansion; a small positive real frequency test alone cannot give the time law.
+3. The static slope provides a second normalization. Direct integration with displaced edges and the independent transformed first-order system agree with the analytic prediction. The audit also distinguishes flux-only and zero-integral density perturbations. The three intentional corruptions of the jump test fail for distinct reasons. Only the compactified interval calculation provides numerical enclosures.
+4. Conservation includes the jump displacement, but does not prevent a second shock. A proof still has to control the single-interface dynamics and its large-time trace for fixed nonzero data. No empirical claim about a specific ring gap is made.
